@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets: never commit these
+.env
+*.pem
+credentials*
+
+# Data files stay local
+data/
+*.csv
+*.parquet
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
